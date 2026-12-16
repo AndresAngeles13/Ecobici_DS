@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
+models/
+*.csv
+*.parquet
+*.xlsx
+*.pkl
+*.joblib
+*.h5
+*.pt
+!/**/.gitkeep
